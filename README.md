@@ -1,13 +1,41 @@
-# Hi, I'm Daeyeong Kim 👋
+# Daeyeong Kim
 
-Student at Inha University (Asia-Pacific Logistics, Clothing & Textile Design).
+Logistics student at Inha University who builds small tools with AI.
+Interested in supply chains, fashion, web 3D and automation.
 
-I want to build worlds people can step into, places where beauty, technology
-and people meet to create new experiences. Right now I'm learning by building
-small tools I use every day, and a web 3D game.
+## Education
+- Inha University, Asia-Pacific Logistics (Double major: Clothing & Textile Design) · 2021.03 ~ now
 
-### Projects
-- **[subtitle-notes](https://github.com/makeouthill6666/subtitle-notes)**: turn YouTube lectures and interviews into study notes you can read instead of watch
+## Tech Stack
+- **Languages:** Python, C++ (coursework)
+- **AI & Automation:** Claude Code, ChatGPT, web crawling
+- **Data & ML:** Excel, LightGBM, scikit-learn, YOLOv7, MySQL (basics)
+- **Logistics & GIS:** QGIS, A* route search, SCOR
+- **Game & Design:** Unity, Blender, Figma, Three.js (learning)
 
-### Interests
-Web 3D (Three.js) · game development · automation with AI
+## Experience
+- K-Software Empowerment Bootcamp (KEB), 3rd cohort, 640 hours · 2023.12 ~ 2024.08
+- E-LOG, Inha logistics society · 2024.09 ~ 2025.12
+
+## Projects
+### Tools
+- **subtitle-notes** · 2026.12 · [Repo](https://github.com/makeouthill6666/subtitle-notes)
+  Turns YouTube lectures and interviews into text notes to read instead of watch.
+
+### Logistics & AI
+- **AI quality prediction for strawberry sea freight** · 2025.05 ~ 2025.08
+  Built a LightGBM quality model and a YOLOv7 ripeness classifier for an 8-day sea shipment.
+- **Ship route optimization with geopolitical risk** · 2025.04 ~ 2025.05
+  Found lower-cost Busan to London routes with QGIS grids and A* search.
+- **Generative AI for supply chain risk detection** · 2025.11
+  Designed a prompt pipeline that finds supply chain risks in news.
+
+### Game
+- **Rhythm game (KEB team project)** · 2024.06 ~ 2024.08
+  Designed note judgement, combo and fever-time systems in Unity.
+
+## Awards
+- Top Excellence Award, 2025 KMCA Fall Conference Student Competition · 2025.11
+- Excellence Award, 2nd Sejung Logistics Technology Contest · 2025.08
+- Honorable Mention, 15th KSCM Industrial Application Project Competition · 2025.05
+- Grand Prize, Logistics 4.0 Academic Festival, Inha University · 2025.01

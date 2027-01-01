@@ -1,43 +1,66 @@
 # Daeyeong Kim
 
-Logistics student at Inha University who builds small tools with AI.
-Interested in supply chains, fashion, web 3D and automation.
+Logistics student at Inha University, Korea, with a double major in Clothing & Textile Design.
+I test supply chain ideas with data and build small web tools, using AI coding tools such as Claude Code.
 
-## Education
-- Inha University, Asia-Pacific Logistics (Double major: Clothing & Textile Design) · 2021.03 ~ now
-
-## Tech Stack
-- **Languages:** Python, C++ (coursework)
-- **AI & Automation:** Claude Code, ChatGPT, web crawling
-- **Data & ML:** Excel, LightGBM, scikit-learn, YOLOv7, MySQL (basics)
-- **Logistics & GIS:** QGIS, A* route search, SCOR
-- **Game & Design:** Unity, Blender, Figma, Three.js (learning)
-
-## Experience
-- K-Software Empowerment Bootcamp (KEB), 3rd cohort, 640 hours · 2023.12 ~ 2024.08
-- E-LOG, Inha logistics society · 2024.09 ~ 2025.12
+**Interests:** inventory and demand planning · model evaluation · Three.js · developer tools
 
 ## Projects
+
+### Supply chain and data
+
+**[strawberry-ca-quality](https://github.com/makeouthill6666/strawberry-ca-quality)** · Python, pandas, scikit-learn, LightGBM, XGBoost
+
+Predicts how strawberries keep in controlled-atmosphere sea freight.
+It started as an award-winning contest project that reported R² of about 0.99. I later re-tested it and found that the score came from randomly splitting synthetic rows.
+Leaving out one published measurement at a time gives about 0.90 for firmness, and gas mixes the model has never seen reach 0.55 to 0.70 at best. The repo documents what the data can and cannot support.
+
+**S&OP simulation (The Fresh Connection)** · team leader, supply chain role · 2025.10 ~ 2025.11
+
+Set safety stock for 5 raw materials and 6 finished products, and checked each team proposal against the KPI reports.
+Raw material stock fell from 4.4 to 3.4 weeks while availability rose from 96.0% to 99.5%. Cutting finished goods too far lowered service level from 97.1% to 92.1%, so we rebuilt part of the stock.
+
 ### Tools
-- **subtitle-notes** · 2026.12 · [Repo](https://github.com/makeouthill6666/subtitle-notes)
-  Turns YouTube lectures and interviews into text notes to read instead of watch.
 
-### Logistics & AI
-- **strawberry-ca-quality** · 2025.05 ~ 2025.08, cleaned up 2026.12 · [Repo](https://github.com/makeouthill6666/strawberry-ca-quality)
-  Predicts strawberry quality in controlled-atmosphere sea freight with LightGBM, built from published storage data.
-- **Ship route optimization with geopolitical risk** · 2025.04 ~ 2025.05
-  Found lower-cost Busan to London routes with QGIS grids and A* search.
-- **Generative AI for supply chain risk detection** · 2025.11
-  Designed a prompt pipeline that finds supply chain risks in news.
+**[subtitle-notes](https://github.com/makeouthill6666/subtitle-notes)** · Python CLI
 
-### Game & Web 3D
-- **tiny-planet-town** · 2026.12 · [Repo](https://github.com/makeouthill6666/tiny-planet-town) · [Demo](https://makeouthill6666.github.io/tiny-planet-town/)
-  A Three.js starter for a toon-shaded tiny planet you can walk around, with a town generated from a seed.
-- **Rhythm game (KEB team project)** · 2024.06 ~ 2024.08
-  Designed note judgement, combo and fever-time systems in Unity.
+Turns public YouTube subtitles into readable Markdown notes. Cleans caption noise, skips finished videos on a re-run, and logs why each failure happened.
+
+### Web 3D
+
+| Project | What it does | |
+| --- | --- | --- |
+| [three-anime-sky-water](https://github.com/makeouthill6666/three-anime-sky-water) | Anime-style sky, cloud and water shaders for three.js, importable one at a time | [Demo](https://makeouthill6666.github.io/three-anime-sky-water/) |
+| [neon-rain-alley](https://github.com/makeouthill6666/neon-rain-alley) | A rainy neon alley with wet reflections and GPU rain that lowers its quality on slow devices | [Demo](https://makeouthill6666.github.io/neon-rain-alley/) |
+| [tiny-planet-town](https://github.com/makeouthill6666/tiny-planet-town) | A walkable toon-shaded planet with a town generated from a seed | [Demo](https://makeouthill6666.github.io/tiny-planet-town/) |
+
+All five repos above have automated tests that run on GitHub Actions.
+
+## Open source
+
+Pull requests to [toss/es-toolkit](https://github.com/toss/es-toolkit), in review:
+
+- [#2327](https://github.com/toss/es-toolkit/pull/2327) skip an own `__proto__` key in `sortKeys`, `zipObject` and `flattenObject`
+- [#2329](https://github.com/toss/es-toolkit/pull/2329) treat sparse array holes as `undefined`, like lodash, in the compat array functions
+
+## Skills
+
+- **Data:** Python (pandas, scikit-learn, LightGBM), SQL (SELECT, JOIN, GROUP BY), Excel
+- **Web:** JavaScript, Three.js, Vite, GitHub Actions, built with AI coding tools
+- **Supply chain:** safety stock, S&OP, SCOR, QGIS
+- **Languages:** Korean, English (OPIc IH), Japanese (conversational)
 
 ## Awards
-- Top Excellence Award, 2025 KMCA Fall Conference Student Competition · 2025.11
-- Excellence Award, 2nd Sejung Logistics Technology Contest · 2025.08
-- Honorable Mention, 15th KSCM Industrial Application Project Competition · 2025.05
-- Grand Prize, Logistics 4.0 Academic Festival, Inha University · 2025.01
+
+- Top Excellence Award, 2025 KMCA Fall Conference Student Competition: generative AI for supply chain risk detection · 2025.11
+- Excellence Award, 2nd Sejung Logistics Technology Contest: strawberry quality in sea freight · 2025.08
+- Honorable Mention, 15th KSCM Industrial Application Project Competition: ship routes with geopolitical risk · 2025.05
+- Grand Prize, Logistics 4.0 Academic Festival, Inha University: returns collection network · 2025.01
+
+## Background
+
+- Inha University, Asia-Pacific Logistics and Clothing & Textile Design · 2021.03 ~ now, on leave until 2027.09
+- K-Software Empowerment Bootcamp, 640 hours of Python, data structures and databases · 2023.12 ~ 2024.08
+- E-LOG, Inha logistics society · 2024.09 ~ 2025.12
+
+Happy to talk about supply chain data, Three.js or building with AI. Open an issue on any repo.

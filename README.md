@@ -42,13 +42,6 @@ Turns public YouTube subtitles into readable Markdown notes. Cleans caption nois
 
 All six repos above have automated tests that run on GitHub Actions.
 
-## Open source
-
-Pull requests to [toss/es-toolkit](https://github.com/toss/es-toolkit), in review:
-
-- [#2327](https://github.com/toss/es-toolkit/pull/2327) skip an own `__proto__` key in `sortKeys`, `zipObject` and `flattenObject`
-- [#2329](https://github.com/toss/es-toolkit/pull/2329) treat sparse array holes as `undefined`, like lodash, in the compat array functions
-
 ## Skills
 
 - **Data:** Python (pandas, scikit-learn, LightGBM), SQL (SELECT, JOIN, GROUP BY), Excel

@@ -15,6 +15,12 @@ Predicts how strawberries keep in controlled-atmosphere sea freight.
 It started as an award-winning contest project that reported R² of about 0.99. I later re-tested it and found that the score came from randomly splitting synthetic rows.
 Leaving out one published measurement at a time gives about 0.90 for firmness, and gas mixes the model has never seen reach 0.55 to 0.70 at best. The repo documents what the data can and cannot support.
 
+**[sea-route-risk](https://github.com/makeouthill6666/sea-route-risk)** · Python, NumPy, A* search
+
+Compares the Suez and Cape of Good Hope routes from Busan to London by distance, fuel, ship hire, canal dues and war risk premium.
+For a 24,000 TEU ship, the two cost the carrier the same at a premium of roughly 0.1 to 0.2% of hull value.
+It started as an award-winning contest project. Rebuilding it, I found an error in the original cost table that reversed the conclusion.
+
 **S&OP simulation (The Fresh Connection)** · team leader, supply chain role · 2025.10 ~ 2025.11
 
 Set safety stock for 5 raw materials and 6 finished products, and checked each team proposal against the KPI reports.
@@ -34,7 +40,7 @@ Turns public YouTube subtitles into readable Markdown notes. Cleans caption nois
 | [neon-rain-alley](https://github.com/makeouthill6666/neon-rain-alley) | A rainy neon alley with wet reflections and GPU rain that lowers its quality on slow devices | [Demo](https://makeouthill6666.github.io/neon-rain-alley/) |
 | [tiny-planet-town](https://github.com/makeouthill6666/tiny-planet-town) | A walkable toon-shaded planet with a town generated from a seed | [Demo](https://makeouthill6666.github.io/tiny-planet-town/) |
 
-All five repos above have automated tests that run on GitHub Actions.
+All six repos above have automated tests that run on GitHub Actions.
 
 ## Open source
 

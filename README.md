@@ -1,6 +1,6 @@
 # Daeyeong Kim
 
-Logistics student at Inha University, Korea, with a double major in Clothing & Textile Design.
+Logistics student at Inha University, Korea, with a double major in Fashion Design & Textiles.
 I test supply chain ideas with data and build small web tools, using AI coding tools such as Claude Code.
 
 **Interests:** inventory and demand planning · model evaluation · Three.js · developer tools
@@ -48,18 +48,18 @@ Pull requests to [toss/es-toolkit](https://github.com/toss/es-toolkit), in revie
 - **Data:** Python (pandas, scikit-learn, LightGBM), SQL (SELECT, JOIN, GROUP BY), Excel
 - **Web:** JavaScript, Three.js, Vite, GitHub Actions, built with AI coding tools
 - **Supply chain:** safety stock, S&OP, SCOR, QGIS
-- **Languages:** Korean, English (OPIc IH), Japanese (conversational)
+- **Languages:** Korean, English (OPIc IH)
 
 ## Awards
 
-- Top Excellence Award, 2025 KMCA Fall Conference Student Competition: generative AI for supply chain risk detection · 2025.11
-- Excellence Award, 2nd Sejung Logistics Technology Contest: strawberry quality in sea freight · 2025.08
-- Honorable Mention, 15th KSCM Industrial Application Project Competition: ship routes with geopolitical risk · 2025.05
+- Top Excellence Award, The Korean Society of Management Consulting, 2025 Fall Conference Student Competition: supply chain risk study using generative AI · 2025.11
+- Excellence Award, Sejung Group, 2nd Logistics Technology Contest: strawberry quality in sea freight · 2025.08
+- Encouragement Award, The Korean Society of Supply Chain Management (KSCM), 15th Industrial Application Project Competition: ship routes with geopolitical risk · 2025.05
 - Grand Prize, Logistics 4.0 Academic Festival, Inha University: returns collection network · 2025.01
 
 ## Background
 
-- Inha University, Asia-Pacific Logistics and Clothing & Textile Design · 2021.03 ~ now, on leave until 2027.09
+- Inha University, Asia-Pacific Logistics and Fashion Design & Textiles · 2021.03 ~ now, on leave until 2027.09
 - K-Software Empowerment Bootcamp, 640 hours of Python, data structures and databases · 2023.12 ~ 2024.08
 - E-LOG, Inha logistics society · 2024.09 ~ 2025.12
 

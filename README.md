@@ -18,7 +18,7 @@ Leaving out one published measurement at a time gives about 0.90 for firmness, a
 **[sea-route-risk](https://github.com/makeouthill6666/sea-route-risk)** · Python, NumPy, A* search
 
 Compares the Suez and Cape of Good Hope routes from Busan to London by distance, fuel, ship hire, canal dues and war risk premium.
-For a 24,000 TEU ship, the two cost the carrier the same at a premium of roughly 0.1 to 0.2% of hull value.
+You can change the departure date, speed, weather and premium. For a 24,000 TEU ship, the Cape becomes cheaper for the carrier once the premium passes about 0.2% of hull value, or less in the monsoon.
 It started as an award-winning contest project. Rebuilding it, I found an error in the original cost table that reversed the conclusion.
 
 **S&OP simulation (The Fresh Connection)** · team leader, supply chain role · 2025.10 ~ 2025.11

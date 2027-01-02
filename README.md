@@ -15,7 +15,7 @@ Predicts how strawberries keep in controlled-atmosphere sea freight.
 It started as an award-winning contest project that reported R² of about 0.99. I later re-tested it and found that the score came from randomly splitting synthetic rows.
 Leaving out one published measurement at a time gives about 0.90 for firmness, and gas mixes the model has never seen reach 0.55 to 0.70 at best. The repo documents what the data can and cannot support.
 
-**[sea-route-risk](https://github.com/makeouthill6666/sea-route-risk)** · Python, NumPy, A* search
+**[sea-route-risk](https://github.com/makeouthill6666/sea-route-risk)** · Python, NumPy, A* search · [Demo](https://makeouthill6666.github.io/sea-route-risk/)
 
 Compares the Suez and Cape of Good Hope routes from Busan to London by distance, fuel, ship hire, canal dues and war risk premium.
 You can change the departure date, speed, weather and premium. For a 24,000 TEU ship, the Cape becomes cheaper for the carrier once the premium passes about 0.2% of hull value, or less in the monsoon.
